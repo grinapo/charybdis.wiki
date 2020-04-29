@@ -1,1 +1,1 @@
-Welcome to the charybdis wiki!
+I told you to [[Start here!]] Stupid github.
