@@ -1,0 +1,13 @@
+There are some things which is not yet fixed and knowing it may help to new admins:
+
+* You configure **The Construct** by using the console (or the `!control:SERVERNAME` room). Settings get stored in *RocksDB*. 
+
+* Database/configuration is stored in `SERVERNAME` folder, that's the only parameter you have to use starting the server.
+
+* Using LetsEncrypt certificates works well, but you have to give `fullchain.pem` *twice*:
+  * `net listen matrix * 8448 privkey.pem fullchain.pem fullchain.pem`
+
+* If you screw up the config and the server doesn't start you can force configuraiton by using environment variables like:
+  * `ircd_client_sync_linear_buffer_size=524288 bin/construct SERVERNAME`
+
+* Your helpful crowd sits in the room `#test:zemos.net` 
