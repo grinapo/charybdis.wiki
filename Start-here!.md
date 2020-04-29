@@ -5,4 +5,5 @@ This is a ''community editable'' wiki, so you can help documenting server featur
 * [[Useful console command examples]]
 * [[Known possible problems]]
 * [[About the server]]
-* [[FAQ]]
+* [Frequently Asked Questions](../blob/master/doc/FAQ.md).
+
