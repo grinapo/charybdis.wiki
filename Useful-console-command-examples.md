@@ -1,0 +1,104 @@
+# Some random useful commands
+The console right now lacks comprehensive help; here are some useful commands seen in the wild.
+You can use the console (*CTRL-C*) or the *!control:SERVERNAME* room. Riot is super inconvenient for the latter, but *nheko* (for example) makes it convenient to edit the previous line.
+
+Most of these commands are only interesting throughout the betatesting, like unscrewing room or server states, or examining what's going on. 
+
+## commandless
+These are not commands, but raw data.
+
+### <room_id>
+Shows the known data of the specific room_id.
+
+### <event_id>
+Shows the known data of the specific event_id.
+
+### <event_id> content
+Shows the content field of the specific event_id.
+
+
+***
+
+## room
+<room> can be
+* room_id (`!kjkjkjljlkjkljlk:example.com`)
+* alias (`#alias:example.com`)
+
+### `room events <room>`
+lookup room events
+
+### room head reset <room>
+Rebootstrap room: try to clear and re-retrieve all data from the start
+
+### room restrap <join-event_id> <member_server>
+Re-bootstrap a room from a known join event, using any server which has the said event. Can be usd to rebuild the room graph in case of... need.
+
+### room get <room> [<event_type> [<mxid>]]
+List room events, optionally restricting to the given type or the given mxid. Maybe any of them.
+
+### room state <room>
+Get complete room state according to the server
+
+### room state rebuild <room>
+Rebuild the room state from ? and doing ?, required if ?
+
+### room state space rebuild <room>
+Rebuild harder. It will also ? and possibly ?.
+
+### room members <room>
+Show members of a room according to the server.
+
+### room events <room>
+Show room events (or at least the first few ones).
+
+### room events <room> <int> <int>
+Show events only ? to ?. The first number is ? and the second is ?.
+
+### room purge <room>
+Remove room data from server [will be backfilled if needed]. May be needed to remove <s>histerical</s> historical rooms causing trouble.
+
+
+## rooms
+
+### rooms head reset remote_joined_only
+Mass reset room heads of remote rooms
+
+***
+
+
+## conf
+Configuration and settings.
+
+### conf set ircd.log.info.file.enable true
+Enable logging to file(s).
+
+***
+
+## fed        
+Federation related.
+
+### fed state <room> <server_in_room> eval
+Re-fetch room states through federation
+
+***
+
+## db
+
+### db
+List active databases
+
+### db info <db>
+Information on a database (`events`, `media`).
+
+### db columns <db>
+Show database columns (and their size).
+
+### db compact <db> <table>
+Call a *RocksDB* compaction on <db> (`events` or `media`) <table> (like `_room_head`).
+
+***
+
+## user
+
+### user room_tags <mxid>
+Show room tags of an user. (Supposedly.)
