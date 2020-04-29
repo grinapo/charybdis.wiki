@@ -73,12 +73,14 @@ Mass reset room heads of remote rooms
 
 ***
 
-
 ## conf
 Configuration and settings.
 
 ### `conf set ircd.log.info.file.enable true`
 Enable logging to file(s).
+
+### `conf diff`
+Show all differences between your current configuration and the defaults.
 
 ***
 
