@@ -4,11 +4,14 @@ You can use the console (*CTRL-C*) or the *!control:SERVERNAME* room. Riot is su
 
 Most of these commands are only interesting throughout the betatesting, like unscrewing room or server states, or examining what's going on. 
 
-## commandless
-These are not commands, but raw data.
+## MXID-as-command
+A Matrix-ID itself is recognized as a command for convenience.
 
 ### `<room_id>`
 Shows the known data of the specific room_id.
+
+### `<room_id> <type> <state_key>`
+Shows the known data of an event in the room's state.
 
 ### `<event_id>`
 Shows the known data of the specific event_id.
@@ -16,6 +19,11 @@ Shows the known data of the specific event_id.
 ### `<event_id> content`
 Shows the content field of the specific event_id.
 
+### `<event_id> raw`
+Shows the raw JSON of the specific event_id.
+
+### `<room_alias>`
+Room aliases are resolved to a `room_id` throughout all console commands. In this case it behaves as `<room_id>` was described earlier.
 
 ***
 
