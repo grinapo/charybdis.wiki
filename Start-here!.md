@@ -1,9 +1,3 @@
-Welcome to the first independent Matrix server!
+Okay, github **requires** to have it called [[Home]], so, there you are. I'll delete this soon.
 
-This is a ''community editable'' wiki, so you can help documenting server features, usage, or related information.
-
-* [[Useful console command examples]]
-* [[Known possible problems]]
-* [[About the server]]
-* [Frequently Asked Questions](../blob/master/doc/FAQ.md).
-
+Go to [[Home]] for now.
