@@ -131,3 +131,15 @@ Call a *RocksDB* compaction on <db> (`events` or `media`) <table> (like `_room_h
 
 ### `user room_tags <mxid>`
 Show room tags of an user. (Supposedly.)
+
+***
+
+## redact
+
+### `redact <event_id> [user_id]` or `redact <room> <type> <state_key> [user_id]`
+Quick redact command. The user_id defaults to `@ircd:your.host` which is only useful for internal rooms. For
+public rooms you must give the user with permission to redact.
+
+Some examples:
+`redact !dns:your.host well-known.matrix.server some.host` - drop record from the well-known cache.
+`redact !dns:your.host ircd.net.dns.rrs.AAAA some.host` - drop ip6 record from the DNS cache.
