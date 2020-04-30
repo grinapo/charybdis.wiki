@@ -91,7 +91,7 @@ Log level and facility control.
 List all logging facilities. `CONSOLE` and `FILE` are displayed if active.
 
 ### `log level [level-name]`
-Enable log levels equal and less than provided level. Most severe log level is CRITICAL (0) and least severe level is DEBUG (7). Therefor `log level CRITICAL` only displays CRITICAL messages.
+Enable log levels equal and less than provided level (affects console only). Most severe log level is CRITICAL (0) and least severe level is DEBUG (7). Therefor `log level CRITICAL` only displays CRITICAL messages.
 
 ### `log mask [facility] [...]`
 Only enables facilities listed (affects console only). All other facilities are muted.
