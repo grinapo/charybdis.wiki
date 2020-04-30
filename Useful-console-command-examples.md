@@ -84,6 +84,25 @@ Show all differences between your current configuration and the defaults.
 
 ***
 
+## log
+Log level and facility control.
+
+### `log`
+List all logging facilities. `CONSOLE` and `FILE` are displayed if active.
+
+### `log level [level-name]`
+Enable log levels equal and less than provided level. Most severe log level is CRITICAL (0) and least severe level is DEBUG (7). Therefor `log level CRITICAL` only displays CRITICAL messages.
+
+### `log mask [facility] [...]`
+Only enables facilities listed (affects console only). All other facilities are muted.
+Note: `log mask` with no arguments *mutes all* facilities.
+
+### `log unmask [facility] [...]`
+Mutes all facilities listed (affects console only). All other facilities will be enabled.
+Note: `log unmask` with no arguments *unmutes all* facilities.
+
+***
+
 ## fed        
 Federation related.
 
